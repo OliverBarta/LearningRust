@@ -1,6 +1,6 @@
 ## Number guesser in rust
 
-Requirements:s
+Requirements:
 Rust 1.85 or newer (install from https://rustup.rs)
 
 How to play:
