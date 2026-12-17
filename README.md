@@ -1,4 +1,7 @@
-## number guesser in rust
+## Number guesser in rust
+
+Requirements:s
+Rust 1.85 or newer (install from https://rustup.rs)
 
 How to play:
 1. Put your guess (1-100) in the terminal by typing "cargo run -- add <your guess>". Example: "cargo run -- add 9"
