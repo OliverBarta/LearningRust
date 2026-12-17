@@ -39,7 +39,7 @@ fn main() {
     } else {
         println!("You guessed correctly!, {} was the answer.", num_to_guess);
         fs::write("src/saved_number.txt", get_random_number().to_string()).expect("couldn't save");
-        println!("New random number 1 - 100 chosen. You can play again.")
+        println!("New random number 1 - 100 chosen. You can play again.");
     }
 
 }
